@@ -1,0 +1,82 @@
+
+body{
+        background: url("../imagen/tikal.jpg") ;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+         
+}
+div{
+
+    width: 50%;
+    background: #2b39bd66;
+    margin: 25px;
+    padding: 15px;
+    border: 5px solid #51339766;
+
+
+}
+h1{
+
+    color: rgb(135, 29, 184); 
+    text-align: center;
+    font-size: 45px;
+    font-family: "Arial";
+
+}
+h2{
+
+    color: rgba(177, 117, 5, 0.849); 
+    text-align: left;
+    font-size: 45px;
+    font-family: "Arial";
+    
+}
+h3{
+
+    color: rgb(255, 0, 157); 
+    text-align: left;
+    font-size: 45px;
+    font-family: "Arial";
+
+}
+p{
+
+    color:rgb(14, 14, 22);
+    text-align: justify;
+    font-size: 18px;
+    font-family: "Arial";
+    
+}
+img{
+
+    width: 350px;
+    height: 250px;
+    margin: 25px;
+    align-items: center;
+    border-radius: 50px;
+    border: 15px solid rgb(241, 13, 13);
+}
+a{
+   font-size: 30px;
+   text-decoration: none;
+   margin: 20px;
+   background: rgb(255, 72, 0);
+   padding: 15px;
+   display:inline-block;
+   color: #2314ec
+   
+}
+a:hover{
+    box-shadow: 4px 4px 4px #f3278df3 ;
+    background: rgb(231, 138, 31);
+    color: #2a940af3;
+
+}
+a:active{
+
+    box-shadow: none;
+    background: rgb(69, 2, 100);
+    color: black;
+
+}
